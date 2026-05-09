@@ -1,0 +1,64 @@
+:root {
+  --bg: #0a1a12;
+  --gd: #C9A96E;
+  --gdl: #e8c98a;
+  --tx: #f0e8d8;
+  --tx2: rgba(240, 232, 216, 0.55);
+  --tx3: rgba(240, 232, 216, 0.3);
+  --card: #0f2419;
+  --mid: #0d2018;
+  --div: rgba(201, 169, 110, 0.3);
+  
+  --font-serif: 'Cormorant Garamond', serif;
+  --font-sans: 'Outfit', sans-serif;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--tx);
+  -webkit-tap-highlight-color: transparent;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Base styles for premium feel */
+.app-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  max-width: 480px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--bg);
+  position: relative;
+}
+
+@media (min-width: 481px) {
+  .app-container {
+    border-left: 1px solid rgba(201, 169, 110, 0.08);
+    border-right: 1px solid rgba(201, 169, 110, 0.08);
+    box-shadow: 0 0 50px rgba(0,0,0,0.5);
+  }
+}
+
+/* Custom scrollbar hiding */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
